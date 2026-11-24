@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SENTIERY 드론 비행 연습</title>
+<meta name="description" content="세종사이버대학교 드론로봇융합학과 교육용 드론 비행 연습 시뮬레이터 SENTIERY. 연습장 야외 코스, 공사장 건물 코스, 세종대 캠퍼스를 PC에서 날아 봅니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SENTIERY 드론 비행 연습 시뮬레이터">
+<meta property="og:description" content="세종사이버대학교 드론로봇융합학과 교육용 판. 연습장·건물 코스·세종대 캠퍼스를 PC에서 날아 봅니다.">
+<meta property="og:url" content="https://gnc-chlee.github.io/sentiery-sjcu/">
+<meta property="og:image" content="https://gnc-chlee.github.io/sentiery-sjcu/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="canonical" href="https://gnc-chlee.github.io/sentiery-sjcu/">
+<meta name="theme-color" content="#141b22">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top" aria-label="맨 위로">
+      <img src="img/sjcu-signature.webp" alt="세종사이버대학교" width="720" height="136">
+      <span class="brand-dept">드론로봇융합학과</span>
+    </a>
+    <nav class="nav" aria-label="페이지 차례">
+      <a href="#practice">연습 내용</a>
+      <a href="#vehicles">기체</a>
+      <a href="#start">시작하기</a>
+      <a href="#controls">조작</a>
+      <a href="#faq">묻고 답하기</a>
+      <a class="nav-cta" href="#download">내려받기</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <img class="hero-bg" src="img/hero.webp" alt="연습장 가운데의 4층 공사장 골조와 옥상 전광판. 전광판에 세종사이버대학교 드론로봇융합학과가 적혀 있다." width="1600" height="1234" fetchpriority="high">
+    <div class="hero-shade"></div>
+    <div class="wrap hero-inner">
+      <p class="hero-kicker">세종사이버대학교 드론로봇융합학과 교육용 판</p>
+      <h1 class="hero-title">SENTIERY</h1>
+      <p class="hero-sub">드론 비행 연습 시뮬레이터</p>
+      <p class="hero-lead">연습장과 캠퍼스를 날며 이륙과 정지 비행부터 FPV 게이트 통과까지 PC에서 연습합니다. 재학생과 교직원은 무료로 쓸 수 있습니다.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#download">내려받기</a>
+        <a class="btn btn-ghost" href="#start">사용법 보기</a>
+      </div>
+      <ul class="hero-meta">
+        <li>Windows PC</li>
+        <li>설치 없이 압축을 풀고 실행</li>
+        <li>키보드 · 게임패드 · RC 조종기</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="practice" class="section">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">연습 내용</p>
+        <h2>세 곳에서 날아 봅니다</h2>
+        <p class="section-lead">월드는 연습장과 세종대 캠퍼스 두 곳입니다. 연습장에는 야외 코스와 건물 코스가 있어 일시정지 메뉴에서 바꿀 수 있습니다.</p>
+      </header>
+
+      <article class="feature">
+        <figure class="feature-media">
+          <img src="img/yard-lap.webp" alt="연습장 야외 코스. 주황 아치 게이트 안에 다음 관문 틀이 있고, 그 너머로 안내 띠와 화살표가 이어진다." width="1600" height="900" loading="lazy">
+        </figure>
+        <div class="feature-body">
+          <h3>연습장 · 야외 코스</h3>
+          <p>언덕이 있는 500 m 울타리 연습장입니다. 아치 게이트, 깃발 게이트, 나무 띠 사이 지그재그 통로를 이은 관문 24개를 한 바퀴 돕니다.</p>
+          <p>다음 관문까지 주황색 안내 띠와 화살표가 그려지고, 그다음 관문은 흰 띠로 이어집니다. 출발 게이트를 지나면 랩 시간이 재어지고 기체마다 개인 최고 기록이 남습니다.</p>
+          <dl class="facts">
+            <div><dt>크기</dt><dd>500 × 500 m</dd></div>
+            <div><dt>관문</dt><dd>24개</dd></div>
+            <div><dt>기록</dt><dd>기체별 최고 랩</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="feature feature-flip">
+        <figure class="feature-media">
+          <img src="img/tower-chase.webp" alt="건물 코스를 도는 레이싱 드론을 뒤에서 본 화면. 왼쪽에 층 번호가 붙은 골조 기둥이 보인다." width="1600" height="900" loading="lazy">
+        </figure>
+        <div class="feature-body">
+          <h3>연습장 · 건물 코스 <span class="tag">중급</span></h3>
+          <p>연습장 가운데 4층 공사장 골조를 층마다 드나들며 오르내리는 코스입니다. 층 안 통로가 좁아 높이와 속도를 함께 다뤄야 합니다.</p>
+          <p>타워크레인, 비계, 보호망, 자재 더미가 있는 공사장이고 옥상 전광판의 학과 이름이 연습장 어디서나 보입니다. 일시정지 메뉴의 <b>코스</b> 줄에서 야외 코스와 바꿉니다.</p>
+          <dl class="facts">
+            <div><dt>관문</dt><dd>14개</dd></div>
+            <div><dt>건물</dt><dd>4층 + 옥상</dd></div>
+            <div><dt>난이도</dt><dd>중급</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="feature">
+        <figure class="feature-media">
+          <img src="img/sejong-fpv.webp" alt="세종대 캠퍼스 출발 패드에서 FPV 카메라로 본 화면. 앞쪽에 캠퍼스 건물들이 서 있다." width="1600" height="900" loading="lazy">
+        </figure>
+        <div class="feature-body">
+          <h3>세종대 캠퍼스</h3>
+          <p>1 × 1 km 캠퍼스를 정해진 코스 없이 자유롭게 납니다. 건물 사이를 지나고 높은 건물을 돌아보며 거리와 높이 감각을 익힙니다.</p>
+          <p>캠퍼스는 공개 지도 자료(OpenStreetMap)와 지형 자료로 만들었습니다.</p>
+          <dl class="facts">
+            <div><dt>크기</dt><dd>1 × 1 km</dd></div>
+            <div><dt>방식</dt><dd>자유 비행</dd></div>
+          </dl>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="vehicles" class="section section-tint">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">기체</p>
+        <h2>쉬운 기체에서 FPV 레이서까지</h2>
+        <p class="section-lead">처음이라면 <b>교육용 → 스포츠 → 레이싱 5인치(Angle) → 레이싱 5인치(Acro) → 건물 코스</b> 순서로 올라가기를 권합니다. 비행 중에 <kbd>P</kbd> 키로 그 월드의 다른 기체로 바꿀 수 있습니다.</p>
+      </header>
+
+      <div class="cards">
+        <article class="card">
+          <p class="card-step">1</p>
+          <h3>교육용 · 입문</h3>
+          <p>고도 유지로 시작해 스틱을 놓으면 그 높이에 섭니다. 기울기가 24°로 묶여 있어 이륙, 정지 비행, 착륙, 방향 감각을 먼저 익힙니다. 반응을 일부러 느리게 했습니다.</p>
+          <ul class="card-facts"><li>1.35 kg</li><li>최대 기울기 24°</li><li>고도 유지</li></ul>
+        </article>
+        <article class="card">
+          <p class="card-step">2</p>
+          <h3>스포츠</h3>
+          <p>촬영용 드론 정도로 반응합니다. 오른쪽 스틱이 기울기를 정하고, 놓으면 수평으로 돌아오며 조금 미끄러집니다. 교육용이 답답하게 느껴질 때 넘어갑니다.</p>
+          <ul class="card-facts"><li>최대 기울기 38°</li><li>약 20 m/s</li><li>고도 유지(각도)</li></ul>
+        </article>
+        <article class="card">
+          <p class="card-step">3</p>
+          <h3>레이싱 5인치</h3>
+          <p>FPV 레이서입니다. <b>Angle</b>은 손을 놓으면 수평으로 돌아오고, <b>Acro</b>는 손을 놓아도 그 자세를 유지합니다. <kbd>M</kbd> 키로 바꿉니다. 랩 연습과 게이트 통과용입니다.</p>
+          <ul class="card-facts"><li>0.64 kg</li><li>추력 대 무게 약 12.4</li><li>6S</li></ul>
+        </article>
+        <article class="card">
+          <p class="card-step">4</p>
+          <h3>7인치 장거리</h3>
+          <p>레이서와 같은 방식의 FPV 기체로, 더 무겁고 반응이 느긋하며 오래 납니다. 넓은 곳을 길게 나는 연습에 맞습니다.</p>
+          <ul class="card-facts"><li>1.40 kg</li><li>추력 대 무게 약 3.9</li><li>6S</li></ul>
+        </article>
+      </div>
+
+      <p class="note">FPV 기체는 실제 FPV 드론의 레이트와 에어모드 방식을 따라 만든 비행 모델입니다. 실제 비행 컨트롤러 펌웨어를 돌리는 것은 아닙니다. 메인 메뉴의 <b>FC 설정</b>에서 레이트와 스로틀 곡선을, <b>정비고</b>에서 부품 구성을 바꿔 볼 수 있고 바꾼 값은 이 PC에만 저장됩니다.</p>
+    </div>
+  </section>
+
+  <section id="start" class="section">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">시작하기</p>
+        <h2>내려받아 첫 비행까지</h2>
+      </header>
+
+      <ol class="steps">
+        <li class="step">
+          <div class="step-body">
+            <h3>압축을 풉니다</h3>
+            <p>내려받은 압축 파일을 C:\ 나 바탕 화면처럼 찾기 쉬운 곳에 풉니다. 압축 파일 안에서 바로 실행하지 마세요. 따로 설치하는 과정은 없습니다.</p>
+          </div>
+        </li>
+        <li class="step">
+          <div class="step-body">
+            <h3>SENTIERY.exe 를 실행합니다</h3>
+            <p><code>SENTIERY</code> 폴더 안의 <code>SENTIERY.exe</code> 를 두 번 누릅니다. 'Windows의 PC 보호' 창이 뜨면 <b>추가 정보</b> → <b>실행</b>을 누릅니다.</p>
+            <p>사용 허가 파일은 <code>SENTIERY\license</code> 폴더에 들어 있어 따로 할 일이 없습니다. 타이틀 화면 오른쪽 아래에 학과 이름이 보이면 됩니다.</p>
+          </div>
+          <figure class="step-media"><img src="img/title.webp" alt="타이틀 화면. SENTIERY 글자와 드론 비행 연습 시뮬레이터 부제, 오른쪽 아래에 세종사이버대학교 드론로봇융합학과 표시." width="1600" height="900" loading="lazy"></figure>
+        </li>
+        <li class="step">
+          <div class="step-body">
+            <h3>조종기를 연결합니다 <span class="tag tag-muted">선택</span></h3>
+            <p>RC 조종기는 USB로 꽂아 조이스틱으로 잡히게 한 뒤 메인 메뉴 → <b>설정</b> → <b>조종기</b>에서 보정합니다. 예를 들어 TX16S는 USB로 연결하고 조종기 화면에서 <b>USB Joystick (HID)</b>를 고릅니다.</p>
+            <p>게임패드나 키보드만으로도 날 수 있습니다. 메인 메뉴 아래쪽에 지금 잡힌 입력 장치가 표시됩니다.</p>
+          </div>
+          <figure class="step-media"><img src="img/menu.webp" alt="메인 메뉴. 개인 연습, 정비고, 지상국 설정, FC 설정, 설정, 정보, 종료 줄과 아래쪽 입력 장치 표시." width="1600" height="900" loading="lazy"></figure>
+        </li>
+        <li class="step">
+          <div class="step-body">
+            <h3>월드와 기체를 고릅니다</h3>
+            <p>메인 메뉴의 <b>개인 연습</b>에서 월드를 고르고, 그 월드에서 날 기체를 고르면 출격합니다. 화면 위의 <b>1 월드 · 2 기체 · 3 출격</b> 표시로 지금 단계를 봅니다.</p>
+          </div>
+          <figure class="step-media"><img src="img/vehicles.webp" alt="기체 선택 화면. 교육용 입문이 골라져 있고 오른쪽에 기체 그림과 설명, 비행 모델·시작 모드·최대 기울기·이륙 질량이 보인다." width="1600" height="900" loading="lazy"></figure>
+        </li>
+        <li class="step">
+          <div class="step-body">
+            <h3>시동을 걸고 출발합니다</h3>
+            <p><kbd>Space</kbd>(게임패드 <kbd>A</kbd>)로 시동을 겁니다. 출발 게이트를 지나면 랩 시간이 시작됩니다.</p>
+            <p><kbd>Esc</kbd> 로 일시정지 메뉴를 열면 <b>코스 안내</b>를 켜고 끄거나 <b>코스</b>를 야외 코스와 건물 코스로 바꿀 수 있습니다.</p>
+          </div>
+          <figure class="step-media"><img src="img/start.webp" alt="연습장 출발 패드 위의 레이싱 드론. 화면 가운데에 시동 대기, 시동하고 출발을 지나면 랩이 시작된다는 안내." width="1600" height="900" loading="lazy"></figure>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="hud" class="section section-dark">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">비행 화면</p>
+        <h2>화면 읽는 법</h2>
+      </header>
+      <figure class="annotated">
+        <img src="img/yard-lap.webp" alt="야외 코스 비행 화면 전체." width="1600" height="900" loading="lazy">
+        <span class="pin" style="left:24.5%;top:7%">1</span>
+        <span class="pin" style="left:58.5%;top:7%">2</span>
+        <span class="pin" style="left:75%;top:7%">3</span>
+        <span class="pin" style="left:70%;top:40%">4</span>
+        <span class="pin" style="left:42%;top:88%">5</span>
+        <span class="pin" style="left:83%;top:86%">6</span>
+        <span class="pin" style="left:3%;top:90%">7</span>
+      </figure>
+      <ol class="legend">
+        <li><b>다음 관문</b> 이름과 몇 번째인지, 지난 관문 막대, 이 기체의 개인 최고 기록.</li>
+        <li><b>랩 시간</b>과 직전 랩, 이번 비행의 최고 랩. 관문을 지날 때마다 구간 시간이 잠깐 뜹니다.</li>
+        <li><b>보조 화면</b>. 주 화면이 추적 카메라면 FPV를, FPV면 추적을 보여 줍니다. <kbd>V</kbd> 로 켜고 끕니다.</li>
+        <li><b>다음 관문 틀과 안내 띠</b>. 주황 틀이 지금 지날 관문이고, 화살표 띠가 그 관문을 거쳐 다음 관문까지 이어집니다. 반대쪽으로 들어가면 붉은 X가 보입니다.</li>
+        <li><b>스틱 표시</b>. 왼쪽이 스로틀·요, 오른쪽이 피치·롤입니다. 설정에서 끌 수 있습니다.</li>
+        <li><b>고도 · 속도 · 스로틀</b>과 지금 기체·비행 모드.</li>
+        <li><b>키 안내</b>. R 리셋 · C 카메라 · V 보조 화면 · M 비행 모드 · P 기체 · Esc 일시정지.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="controls" class="section">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow">조작</p>
+        <h2>키보드 · 게임패드 · 조종기</h2>
+        <p class="section-lead">FPV 기체는 키보드로 다루기 어렵습니다. 레이싱 5인치와 7인치는 게임패드나 RC 조종기를 권합니다. 키는 <b>설정 → 조종기 → 키 지정</b>에서 바꿀 수 있습니다.</p>
+      </header>
+
+      <div class="tables">
+        <div class="table-block">
+          <h3>모든 기체</h3>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th>키보드</th><th>게임패드</th><th>동작</th></tr></thead>
+              <tbody>
+                <tr><td><kbd>Space</kbd></td><td><kbd>A</kbd></td><td>시동 · 시동 끄기</td></tr>
+                <tr><td><kbd>M</kbd></td><td><kbd>X</kbd></td><td>비행 모드 바꾸기</td></tr>
+                <tr><td><kbd>C</kbd></td><td><kbd>Y</kbd></td><td>카메라(FPV · 추적)</td></tr>
+                <tr><td><kbd>V</kbd></td><td><kbd>LB</kbd></td><td>보조 화면</td></tr>
+                <tr><td><kbd>R</kbd></td><td><kbd>Back</kbd></td><td>리셋</td></tr>
+                <tr><td><kbd>P</kbd></td><td></td><td>이 월드의 다른 기체로</td></tr>
+                <tr><td><kbd>Esc</kbd></td><td></td><td>일시정지 메뉴</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="table-block">
+          <h3>교육용 · 스포츠</h3>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th>키보드</th><th>동작</th></tr></thead>
+              <tbody>
+                <tr><td><kbd>W</kbd> <kbd>S</kbd></td><td>상승 · 하강</td></tr>
+                <tr><td><kbd>A</kbd> <kbd>D</kbd></td><td>요(제자리 좌우 회전)</td></tr>
+                <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>피치(앞뒤)</td></tr>
+                <tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>롤(좌우)</td></tr>
+                <tr><td><kbd>Shift</kbd></td><td>정지(브레이크)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="table-block">
+          <h3>레이싱 5인치 · 7인치</h3>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th>키보드</th><th>동작</th></tr></thead>
+              <tbody>
+                <tr><td><kbd>W</kbd> <kbd>S</kbd></td><td>스로틀 올림 · 내림(손을 떼도 그 값 유지)</td></tr>
+                <tr><td><kbd>Shift</kbd></td><td>정지 비행 스로틀로</td></tr>
+                <tr><td><kbd>A</kbd> <kbd>D</kbd></td><td>요</td></tr>
+                <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>피치</td></tr>
+                <tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>롤</td></tr>
+                <tr><td><kbd>M</kbd></td><td>Acro · Angle</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="table-block">
+          <h3>게임패드 · RC 조종기 스틱</h3>
+          <div class="table-scroll">
+            <table>
+              <thead><tr><th>스틱</th><th>동작</th></tr></thead>
+              <tbody>
+                <tr><td>왼쪽 위아래</td><td>스로틀(교육용은 상승 · 하강)</td></tr>
+                <tr><td>왼쪽 좌우</td><td>요</td></tr>
+                <tr><td>오른쪽 위아래</td><td>피치</td></tr>
+                <tr><td>오른쪽 좌우</td><td>롤</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note">흔히 쓰는 모드 2 배치입니다. RC 조종기는 설정 → 조종기에서 채널과 스위치를 맞춥니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="download" class="section section-tint">
+    <div class="wrap download">
+      <div class="download-main">
+        <p class="eyebrow">내려받기</p>
+        <h2>2026년 11월 판</h2>
+        <p>압축 파일 하나에 프로그램과 사용 허가 파일, 안내문이 모두 들어 있습니다.</p>
+        <!-- 배포 때 학교 홈페이지 등 실제 내려받기 주소로 바꾼다 -->
+        <a class="btn btn-primary btn-lg is-pending" href="#download" aria-disabled="true">내려받기 주소 준비 중</a>
+        <dl class="facts facts-wide">
+          <div><dt>파일</dt><dd><code>SENTIERY_SJCU_2026-11-24.zip</code></dd></div>
+          <div><dt>크기</dt><dd>압축 119 MB · 풀면 약 330 MB</dd></div>
+          <div><dt>사용 기간</dt><dd>2027년 5월 24일까지</dd></div>
+        </dl>
+        <details class="hash">
+          <summary>파일 확인값(SHA-256)</summary>
+          <p>받은 파일이 온전한지 확인하려면 PowerShell 에서 <code>Get-FileHash SENTIERY_SJCU_2026-11-24.zip</code> 를 실행해 아래 값과 비교합니다.</p>
+          <code class="hash-value">3c66b80a98e7b888a93ef2cb81e05f12d96375910bdbc895012b8ecfcfb9c57b</code>
+        </details>
+      </div>
+      <div class="download-side">
+        <h3>필요한 PC</h3>
+        <ul class="plain">
+          <li><b>운영 체제</b> Windows 64비트</li>
+          <li><b>설치</b> 없음. 인터넷 연결이나 계정 없이 실행되도록 만들었습니다.</li>
+          <li><b>확인한 PC</b> 개발 PC(Windows 11, Ryzen 7 5800X, RTX 3060, 1920×1080). 노트북 내장 그래픽 같은 다른 PC에서는 아직 확인하지 않았습니다. 화면이 느리면 설정에서 그래픽 품질과 해상도를 낮춥니다.</li>
+        </ul>
+        <h3>사용 기간과 새 판</h3>
+        <ul class="plain">
+          <li>사용 허가 파일에 적힌 날짜까지 씁니다. 날짜는 메인 메뉴 → <b>정보</b> → <b>제품 정보</b>의 '사용 허가'에서 봅니다.</li>
+          <li>기간이 지나면 새 판을 받아 같은 방법으로 풀어 씁니다. 설정과 기록은 PC의 사용자 폴더에 남아 새 판에서 이어집니다.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="section">
+    <div class="wrap narrow">
+      <header class="section-head">
+        <p class="eyebrow">묻고 답하기</p>
+        <h2>막혔을 때</h2>
+      </header>
+      <div class="faq">
+        <details>
+          <summary>'Windows의 PC 보호' 창이 떠서 실행이 안 돼요.</summary>
+          <p>처음 보는 프로그램이라 Windows가 확인을 묻는 창입니다. <b>추가 정보</b>를 누른 뒤 나오는 <b>실행</b>을 누릅니다.</p>
+        </details>
+        <details>
+          <summary>사용 허가가 없다거나 기간이 지났다고 나와요.</summary>
+          <p>압축 파일 안에서 바로 실행했거나 <code>SENTIERY\license</code> 폴더를 옮기거나 지우지 않았는지 확인합니다. 기간이 지났다면 새 판을 받아 풉니다.</p>
+        </details>
+        <details>
+          <summary>조종기가 잡히지 않아요.</summary>
+          <p>조종기를 USB 조이스틱 방식으로 연결했는지 확인합니다(TX16S는 USB 연결 뒤 <b>USB Joystick (HID)</b>). 그다음 설정 → 조종기에서 보정합니다. 메인 메뉴 아래쪽 입력 장치 표시에 조종기가 보이면 잡힌 것입니다.</p>
+        </details>
+        <details>
+          <summary>FPV 기체가 너무 예민해서 바로 떨어져요.</summary>
+          <p><kbd>M</kbd> 키로 <b>Angle</b> 모드로 바꾸면 손을 놓을 때 수평으로 돌아옵니다. 그래도 어렵다면 교육용과 스포츠 기체로 먼저 연습합니다. 키보드보다 게임패드나 조종기가 훨씬 다루기 쉽습니다.</p>
+        </details>
+        <details>
+          <summary>목록에 x500 · VTOL 기체가 흐리게 보여요.</summary>
+          <p>이 기체들은 실제 ArduPilot 비행 펌웨어를 PC에서 따로 돌리는 방식(SITL)으로 납니다. 이 판에는 그 실행 파일이 들어 있지 않아 고를 수 없습니다. 메인 메뉴의 <b>지상국 설정 · ArduPilot</b>도 이 기체들을 위한 화면입니다.</p>
+        </details>
+        <details>
+          <summary>화면이 끊기거나 느려요.</summary>
+          <p>설정에서 그래픽 품질과 해상도를 낮추고, 보조 화면(<kbd>V</kbd>)을 끕니다.</p>
+        </details>
+        <details>
+          <summary>설정과 기록은 어디에 저장되나요?</summary>
+          <p><code>%USERPROFILE%\AppData\LocalLow\Sentiery\SENTIERY</code> 에 저장됩니다. 프로그램 폴더를 지우거나 새 판으로 바꿔도 이 폴더는 남습니다. 문제가 생기면 같은 폴더의 <code>Player.log</code> 에 실행 기록이 남습니다.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="terms" class="section section-tint">
+    <div class="wrap narrow">
+      <header class="section-head">
+        <p class="eyebrow">이용 조건</p>
+        <h2>쓰기 전에 읽어 주세요</h2>
+      </header>
+      <ul class="plain terms">
+        <li>세종사이버대학교 재학생과 교직원이 교육과 연습 목적으로 무료로 쓸 수 있습니다.</li>
+        <li>이 판과 사용 허가 파일을 학교 밖의 사람에게 다시 배포하지 마세요.</li>
+        <li>자세한 조건은 프로그램 폴더의 <code>EULA-ko.txt</code>(별지 3)와 앱의 정보 → 사용권 계약에 있습니다.</li>
+        <li>이 프로그램은 연습용이며 실제 비행의 안전이나 자격 취득을 보증하지 않습니다. 실제 드론은 항공 안전 법규에 따라 날립니다.</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p>© 2026 이충현(Choonghyun Lee). All rights reserved. · 제작 센티어리</p>
+    <p>세종사이버대학교의 교표와 이름은 학교의 것입니다.</p>
+    <p class="footer-credits">세종대 캠퍼스 지도 © OpenStreetMap contributors (ODbL) · 지형 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA. 그 밖의 외부 자료는 프로그램 폴더의 <code>THIRD-PARTY-NOTICES.txt</code> 에 있습니다. 이 페이지의 글꼴은 Pretendard(SIL Open Font License)입니다.</p>
+  </div>
+</footer>
+
+</body>
+</html>
