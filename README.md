@@ -1,6 +1,6 @@
 # 드론로봇융합학과 드론 실습 도구
 
-세종사이버대학교 드론로봇융합학과 학생이 쓰는 드론 실습 도구를 모은 정적 페이지다. GitHub Pages 로 https://sentiery-labs.github.io/sjcu/ 에 올린다.
+세종사이버대학교 드론로봇융합학과 학생이 쓰는 드론 실습 도구를 모은 정적 페이지다. GitHub Pages 로 https://sentiery-labs.github.io/sjcu_drone/ 에 올린다(저장소 `sentiery-labs/sjcu_drone`).
 
 - `index.html` — 도구 모음(비행 연습 시뮬레이터, 비행시간 계산기, 비행 로그 분석기 "준비 중")
 - `simulator/index.html` — 비행 연습 시뮬레이터 홍보·사용법·내려받기
