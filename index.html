@@ -14,118 +14,16 @@
 <meta property="og:image:height" content="630">
 <link rel="canonical" href="https://sentiery-labs.github.io/sjcu_drone/">
 <meta name="theme-color" content="#141b22">
+<meta name="generator" content="Astryx 0.7.17 (static render)">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="assets/reset.css">
+<link rel="stylesheet" href="assets/astryx.css">
+<link rel="stylesheet" href="assets/theme.css">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-
-<header class="topbar">
-  <div class="wrap topbar-inner">
-    <a class="brand" href="#top" aria-label="맨 위로">
-      <img src="img/sjcu-signature.webp" alt="세종사이버대학교" width="720" height="136">
-      <span class="brand-dept">드론로봇융합학과</span>
-    </a>
-    <nav class="nav" aria-label="페이지 차례">
-      <a href="#tools">도구</a>
-      <a href="#flow">쓰는 순서</a>
-      <a class="nav-cta" href="simulator/">시뮬레이터</a>
-    </nav>
-  </div>
-</header>
-
-<main id="top">
-
-  <section class="hero hero-compact">
-    <img class="hero-bg" src="img/hero.webp" alt="" width="1600" height="1234" fetchpriority="high">
-    <div class="hero-shade"></div>
-    <div class="wrap hero-inner">
-      <p class="hero-kicker">세종사이버대학교 드론로봇융합학과</p>
-      <h1 class="hero-title">드론 실습 도구</h1>
-      <p class="hero-lead">수업과 개인 연습에 쓰는 드론 도구를 한곳에 모았습니다. PC에서 나는 비행 시뮬레이터부터 브라우저에서 바로 여는 계산기까지, 필요한 것을 골라 쓰세요.</p>
-    </div>
-  </section>
-
-  <section id="tools" class="section">
-    <div class="wrap">
-      <header class="section-head">
-        <p class="eyebrow">도구</p>
-        <h2>지금 쓸 수 있는 도구</h2>
-      </header>
-
-      <div class="tools">
-        <article class="tool">
-          <a class="tool-media" href="simulator/" tabindex="-1" aria-hidden="true">
-            <img src="img/tools/simulator.webp" alt="" width="960" height="600" loading="lazy">
-          </a>
-          <div class="tool-body">
-            <p class="badges"><span class="badge">Windows PC</span><span class="badge badge-muted">내려받아 실행</span></p>
-            <h3><a href="simulator/">비행 연습 시뮬레이터</a></h3>
-            <p>연습장 야외 코스, 공사장 건물 코스, 세종대 캠퍼스를 날며 이륙과 정지 비행부터 FPV 게이트 통과까지 연습합니다. 키보드, 게임패드, RC 조종기로 조종합니다.</p>
-            <a class="tool-link" href="simulator/">사용법과 내려받기 <span aria-hidden="true">→</span></a>
-          </div>
-        </article>
-
-        <article class="tool">
-          <a class="tool-media" href="https://sentiery-labs.github.io/drone-flight-time-calculator/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-            <img src="img/tools/calculator.webp" alt="" width="960" height="600" loading="lazy">
-          </a>
-          <div class="tool-body">
-            <p class="badges"><span class="badge">브라우저</span><span class="badge badge-muted">설치 없음</span></p>
-            <h3><a href="https://sentiery-labs.github.io/drone-flight-time-calculator/" target="_blank" rel="noopener">비행시간 계산기</a></h3>
-            <p>기체, 배터리, 모터와 프로펠러, 탑재물 조건으로 멀티콥터·고정익·VTOL의 비행시간을 어림합니다. 조건을 바꿔 가며 나란히 비교할 수 있습니다.</p>
-            <a class="tool-link" href="https://sentiery-labs.github.io/drone-flight-time-calculator/" target="_blank" rel="noopener">계산기 열기 <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-
-        <article class="tool tool-pending">
-          <div class="tool-media">
-            <img src="img/tools/logcheck.webp" alt="" width="960" height="600" loading="lazy">
-          </div>
-          <div class="tool-body">
-            <p class="badges"><span class="badge">브라우저</span><span class="badge badge-soon">준비 중</span></p>
-            <h3>비행 로그 분석기</h3>
-            <p>PX4(.ulg)와 ArduPilot(.bin) 비행 로그를 올려 PID 응답 보고서, 비행 그래프, 3D 비행 경로를 한곳에서 봅니다.</p>
-            <span class="tool-link is-off">준비되면 이곳에 연결합니다</span>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="flow" class="section section-tint">
-    <div class="wrap">
-      <header class="section-head">
-        <p class="eyebrow">쓰는 순서</p>
-        <h2>연습하고, 따져 보고, 돌아봅니다</h2>
-      </header>
-      <ol class="flow">
-        <li>
-          <h3>연습</h3>
-          <p>실제 드론을 날리기 전에 시뮬레이터로 조종에 익숙해집니다. 교육용 기체로 이륙과 정지 비행을 익히고 FPV 기체와 건물 코스로 넘어갑니다.</p>
-        </li>
-        <li>
-          <h3>설계</h3>
-          <p>기체를 꾸리거나 임무를 짤 때 계산기로 배터리와 탑재물에 따른 비행시간을 미리 따져 봅니다.</p>
-        </li>
-        <li>
-          <h3>분석</h3>
-          <p>실제로 날린 뒤에는 비행 로그로 자세 응답과 경로를 돌아보고 다음 비행을 준비합니다.</p>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-</main>
-
-<footer class="footer">
-  <div class="wrap footer-inner">
-    <p>© 2026 이충현(Choonghyun Lee). All rights reserved. · SENTIERY</p>
-    <p>세종사이버대학교의 교표와 이름은 학교의 것입니다.</p>
-    <p class="footer-credits">이 페이지의 글꼴은 Pretendard(SIL Open Font License)입니다.</p>
-  </div>
-</footer>
-
+<link rel="preload" as="image" href="img/sjcu-signature.webp"/><link rel="preload" as="image" href="img/hero.webp" fetchPriority="high"/><div class="xjp7ctv x1tgivj0 x9ynric xjm74w1 xw6l6zx" data-astryx-theme="neutral"><header class="topbar"><div class="wrap topbar-inner"><a class="brand" href="#top" aria-label="드론 실습 도구 첫 화면으로"><img src="img/sjcu-signature.webp" alt="세종사이버대학교" width="720" height="136"/><span class="brand-dept">드론로봇융합학과</span></a><nav class="nav" aria-label="페이지 차례"><a class="astryx-button x1k57tk5 x1vidyx5 x1t137rt x1jhp3zv xx47ajj x16bblx1 x1wfwxd8 x13aywxo x1n2onr6 x3nfvp2 x6s0dn4 xl56j7k x1txdalj xce4md1 xrrkdod xc342km xng3xce x1jxw6zd xjb2p0i xcr08ib x1kq96og x1e4wzip xuxw1ft xeuugli x193iq5w x1ypdohk x16khyan xrafxwg xrkqygm xuedmi6 x12w9bfk xlr8y92 x7xd7g3 x11z29ks xli5ek3 xem8lmn xogcwkh x1t1ddl7 xziyay6 xz2mauf x1l7afqf x14e4jsf x6su2wr xif6eam x1ocadqd x1ukh9kf xrkptjy xjscm90 x1kec4ew x13r5q6d x1dn949c xw7rim2 xr9xsjc x1bxn267 x1osot8d xbkwwzw x10t12yn x1dn5vsf x7uyq82 x3f84ok x7ngsy6 x10ogxw0 xubczrd x18xnkjv xmvprkv xetgvay x1mrddfy x1hl2dhg x3oybdh x1u44piu x1pcrg6r xhr8rl2 x1ua7476 x11q126q x7208gc x6cxksl x1gnnqk1 xjbqb8w x1tgivj0" data-variant="ghost" data-size="sm" data-elevation="none" data-astryx-pressable="" data-astryx-edge-comp="" href="#tools"><span class="x78zum5 x1iyjqo2 xs83m0k xdl72j9 xkh2ocl x1beo9mf x18qz0cn x1h91t0o xarpa2k x14kbac9 xeuugli x1fjtqre x7b72wb x1ukc1h5 x1c440c0"><span class="xb3r6kr xlyipyv xeuugli">도구</span></span><span role="status" aria-live="polite" class="x10l6tqk x1i1rx1s xjm9jq1 xkdpibf x1717udv xb3r6kr xzpqnlu xuxw1ft xng3xce x13vifvy x1o0tod x47corl x87ps6o"></span></a><a class="astryx-button x1k57tk5 x1vidyx5 x1t137rt x1jhp3zv xx47ajj x16bblx1 x1wfwxd8 x13aywxo x1n2onr6 x3nfvp2 x6s0dn4 xl56j7k x1txdalj xce4md1 xrrkdod xc342km xng3xce x1jxw6zd xjb2p0i xcr08ib x1kq96og x1e4wzip xuxw1ft xeuugli x193iq5w x1ypdohk x16khyan xrafxwg xrkqygm xuedmi6 x12w9bfk xlr8y92 x7xd7g3 x11z29ks xli5ek3 xem8lmn xogcwkh x1t1ddl7 xziyay6 xz2mauf x1l7afqf x14e4jsf x6su2wr xif6eam x1ocadqd x1ukh9kf xrkptjy xjscm90 x1kec4ew x13r5q6d x1dn949c xw7rim2 xr9xsjc x1bxn267 x1osot8d xbkwwzw x10t12yn x1dn5vsf x7uyq82 x3f84ok x7ngsy6 x10ogxw0 xubczrd x18xnkjv xmvprkv xetgvay x1mrddfy x1hl2dhg x3oybdh x1u44piu x1pcrg6r xhr8rl2 x1ua7476 x11q126q x7208gc x6cxksl x1gnnqk1 xjbqb8w x1tgivj0" data-variant="ghost" data-size="sm" data-elevation="none" data-astryx-pressable="" data-astryx-edge-comp="" href="#flow"><span class="x78zum5 x1iyjqo2 xs83m0k xdl72j9 xkh2ocl x1beo9mf x18qz0cn x1h91t0o xarpa2k x14kbac9 xeuugli x1fjtqre x7b72wb x1ukc1h5 x1c440c0"><span class="xb3r6kr xlyipyv xeuugli">쓰는 순서</span></span><span role="status" aria-live="polite" class="x10l6tqk x1i1rx1s xjm9jq1 xkdpibf x1717udv xb3r6kr xzpqnlu xuxw1ft xng3xce x13vifvy x1o0tod x47corl x87ps6o"></span></a><a class="astryx-button x1k57tk5 x1vidyx5 x1t137rt x1jhp3zv xx47ajj x16bblx1 x1wfwxd8 x13aywxo x1n2onr6 x3nfvp2 x6s0dn4 xl56j7k x1txdalj xce4md1 xrrkdod x1jxw6zd xjb2p0i xcr08ib x1kq96og x1e4wzip xuxw1ft xeuugli x193iq5w x1ypdohk x16khyan xrafxwg xrkqygm xuedmi6 x12w9bfk xlr8y92 x7xd7g3 x11z29ks xli5ek3 xem8lmn xogcwkh x1t1ddl7 xziyay6 xz2mauf x1l7afqf x14e4jsf x6su2wr xif6eam x1ocadqd x1ukh9kf xrkptjy xjscm90 x1kec4ew x13r5q6d x1dn949c xw7rim2 xr9xsjc x1bxn267 x1osot8d xbkwwzw x10t12yn x1dn5vsf x7uyq82 x3f84ok x7ngsy6 x10ogxw0 xubczrd x18xnkjv xmvprkv xetgvay x1mrddfy x1hl2dhg x3oybdh x1u44piu x1pcrg6r xhr8rl2 x1ua7476 x11q126q x7208gc x6cxksl x1gnnqk1 xc342km x13rsnn2 xng3xce xx61lck x1ylmb6m x1ewilqj x17wrial x1kbggj7 xysjls1" data-variant="primary" data-size="sm" data-elevation="none" data-astryx-pressable="" href="simulator/"><span class="x78zum5 x1iyjqo2 xs83m0k xdl72j9 xkh2ocl x1beo9mf x18qz0cn x1h91t0o xarpa2k x14kbac9 xeuugli x1fjtqre x7b72wb x1ukc1h5 x1c440c0"><span class="xb3r6kr xlyipyv xeuugli">시뮬레이터</span></span><span role="status" aria-live="polite" class="x10l6tqk x1i1rx1s xjm9jq1 xkdpibf x1717udv xb3r6kr xzpqnlu xuxw1ft xng3xce x13vifvy x1o0tod x47corl x87ps6o"></span></a></nav></div></header><main id="top"><section class="hero hero-compact"><img class="hero-bg" src="img/hero.webp" alt="" width="1600" height="1234" fetchPriority="high"/><div class="hero-shade"></div><div class="wrap hero-inner"><p class="astryx-text x1tgivj0 xjm74w1 xw6l6zx x2mo6ok x1lliihq xh015us hero-kicker" data-type="body" data-color="primary">세종사이버대학교 드론로봇융합학과</p><h1 class="astryx-heading x1tgivj0 xcg7oai xfmsba7 x1v68xuy x1lliihq xh015us hero-title hero-title-compact" data-level="1" data-color="primary">드론 실습 도구</h1><p class="astryx-text x1tgivj0 xjm74w1 xw6l6zx xxovm9e x1lliihq xh015us hero-lead" data-type="body" data-color="primary">수업과 개인 연습에 쓰는 드론 도구를 한곳에 모았습니다. PC에서 나는 비행 시뮬레이터부터 브라우저에서 바로 여는 계산기까지, 필요한 것을 골라 쓰세요.</p></div></section><section id="tools" class="band band-plain"><div class="wrap"><div class="section-head"><p class="astryx-text x1tgivj0 xcr08ib x1kq96og xmhvcl5 x1lliihq xh015us eyebrow" data-type="label" data-color="primary">도구</p><h2 class="astryx-heading x1tgivj0 x1xvnhcw x1cpk1wn x12yy4cs x1lliihq xh015us x1w2vvpw section-title" data-level="2" data-color="primary">지금 쓸 수 있는 도구</h2></div><div class="astryx-grid xrvj5dj xqketvx x1qh66ti" data-gap="6" style="--x-gridTemplateColumns:repeat(auto-fill, minmax(min(100%, max(300px, calc((100% - 2 * var(--spacing-6)) / 3))), 1fr))"><div class="astryx-card x2kkz0m x1gjg4y x1ur0lmo xkl5mm8 x19py3nq x6fxh76 x195ugj0 xcbdnlk xdnta9e x153u1i6 xeuugli x7giv3 x1p8z4y0 x1de1mus x1nn8khe x9f619 x1vii845 xojybgt xfdwxua xu0ipoa x11k4f5r x1q3ppug xadgj3j x1p6yq3h x1fyui2f x4j7gld x19rxvyz xlimi1b x1o1bq0k x1t5kaiv x1506i8g x3z1glp x1as34vp xspp1mx x1tkjg3g xjxkvnp xprenbh x1fiew8m x1wyi48l x1xfe2ni x1buvt6y xyglmdk xo6h1o1 xmq3u8m x5rr2qb xp1ds82 x1pmdxx9 x137k1ec x135ma50 xcfde6v x1jxik6w x1x9b3rp x1os27km x18wmv1g x1fj5z48 x102ry9 xcwbja2 xpl7j7d x1q2p8vm x1jkigeo xrfh3k4 x1litavf x1y0btm7 x1n2onr6 x1ypdohk x16khyan x1hl2dhg x1heor9g x14i3s5s xs19ii7 x12frdag x1nex4ik xbv1mwh xshfolx x1xcegdw xuedmi6 xo2sced x18etpvv xlr8y92 xro0fum x1s9pv7w xb8awce x1a5qima xmfmiv1 x1hn5ov8 x1s928wv x1j6awrg xarstr8 x2q1x1w x1ywzrc5 x1xg7wox x15tr235 x1l4pwez x97pup0 x12t15ek x1ntmb8i x1dlmc9c xszhkds x1l0fnur x1l0866b x7bosnz x1rd1oi2 xlif165 x11z29ks xli5ek3 x14e4jsf xem8lmn xogcwkh x1t1ddl7 xziyay6 xz2mauf x1l7afqf x1xwh4np astryx-clickable-card x1k57tk5 x11j6mr8 x1t137rt xciu248 x1uy843r x1wfwxd8 x1jumodi" data-variant="default" data-elevation="low" data-astryx-pressable=""><a target="_self" aria-label="비행 연습 시뮬레이터" tabindex="0" class="x10l6tqk x1i1rx1s xjm9jq1 x1717udv xkdpibf xb3r6kr xzpqnlu xuxw1ft xc342km" href="simulator/"></a><div class="astryx-stack x78zum5 xdt5ytf xewh9hi x4olc9o" data-direction="vertical" data-gap="3"><div class="tool-media"><img src="img/tools/simulator.webp" alt="" width="960" height="600" loading="lazy"/></div><div class="astryx-stack x78zum5 xdt5ytf xak3so x1x7z4sm x1vsv5vr x1nryj5t" data-direction="vertical" data-gap="2"><div class="astryx-stack x78zum5 x1q0g3np x1thn6ci xhq53yo x1a02dak" data-direction="horizontal" data-gap="1.5" data-wrap="wrap"><span class="astryx-badge x3nfvp2 x6s0dn4 xl56j7k xzye2dw x1grt7ep xt970qd xf314gf xjspbzw xjb2p0i x141an7d x1ltkj2j x1e4wzip xuxw1ft xeq5yr9 x193iq5w xeuugli x1tn5z8q x1o0wnni x1vvqiwl" data-variant="blue" title="Windows PC"><span dir="ltr" class="xb3r6kr xlyipyv xeuugli x4ej8vm">Windows PC</span></span><span class="astryx-badge x3nfvp2 x6s0dn4 xl56j7k xzye2dw x1grt7ep xt970qd xf314gf xjspbzw xjb2p0i x141an7d x1ltkj2j x1e4wzip xuxw1ft xeq5yr9 x193iq5w xeuugli x1tn5z8q xxqga8b xzfxgs9" data-variant="neutral" title="내려받아 실행"><span dir="ltr" class="xb3r6kr xlyipyv xeuugli x4ej8vm">내려받아 실행</span></span></div><h3 class="astryx-heading x1tgivj0 xii13ha xwjzt0u x1jcxfy8 x1lliihq xh015us" data-level="3" data-color="primary">비행 연습 시뮬레이터</h3><p class="astryx-text xv1l7n4 xjm74w1 xw6l6zx xxovm9e x1lliihq xh015us" data-type="body" data-color="secondary">연습장 야외 코스, 공사장 건물 코스, 세종대 캠퍼스를 날며 이륙과 정지 비행부터 FPV 게이트 통과까지 연습합니다. 키보드, 게임패드, RC 조종기로 조종합니다.</p><p class="astryx-text xjse4m1 xjm74w1 xw6l6zx x2mo6ok x1lliihq xh015us tool-action" data-type="body" data-color="accent">사용법과 내려받기 →</p></div></div></div><div class="astryx-card x2kkz0m x1gjg4y x1ur0lmo xkl5mm8 x19py3nq x6fxh76 x195ugj0 xcbdnlk xdnta9e x153u1i6 xeuugli x7giv3 x1p8z4y0 x1de1mus x1nn8khe x9f619 x1vii845 xojybgt xfdwxua xu0ipoa x11k4f5r x1q3ppug xadgj3j x1p6yq3h x1fyui2f x4j7gld x19rxvyz xlimi1b x1o1bq0k x1t5kaiv x1506i8g x3z1glp x1as34vp xspp1mx x1tkjg3g xjxkvnp xprenbh x1fiew8m x1wyi48l x1xfe2ni x1buvt6y xyglmdk xo6h1o1 xmq3u8m x5rr2qb xp1ds82 x1pmdxx9 x137k1ec x135ma50 xcfde6v x1jxik6w x1x9b3rp x1os27km x18wmv1g x1fj5z48 x102ry9 xcwbja2 xpl7j7d x1q2p8vm x1jkigeo xrfh3k4 x1litavf x1y0btm7 x1n2onr6 x1ypdohk x16khyan x1hl2dhg x1heor9g x14i3s5s xs19ii7 x12frdag x1nex4ik xbv1mwh xshfolx x1xcegdw xuedmi6 xo2sced x18etpvv xlr8y92 xro0fum x1s9pv7w xb8awce x1a5qima xmfmiv1 x1hn5ov8 x1s928wv x1j6awrg xarstr8 x2q1x1w x1ywzrc5 x1xg7wox x15tr235 x1l4pwez x97pup0 x12t15ek x1ntmb8i x1dlmc9c xszhkds x1l0fnur x1l0866b x7bosnz x1rd1oi2 xlif165 x11z29ks xli5ek3 x14e4jsf xem8lmn xogcwkh x1t1ddl7 xziyay6 xz2mauf x1l7afqf x1xwh4np astryx-clickable-card x1k57tk5 x11j6mr8 x1t137rt xciu248 x1uy843r x1wfwxd8 x1jumodi" data-variant="default" data-elevation="low" data-astryx-pressable=""><a target="_blank" aria-label="비행시간 계산기" tabindex="0" class="x10l6tqk x1i1rx1s xjm9jq1 x1717udv xkdpibf xb3r6kr xzpqnlu xuxw1ft xc342km" href="https://sentiery-labs.github.io/drone-flight-time-calculator/"></a><div class="astryx-stack x78zum5 xdt5ytf xewh9hi x4olc9o" data-direction="vertical" data-gap="3"><div class="tool-media"><img src="img/tools/calculator.webp" alt="" width="960" height="600" loading="lazy"/></div><div class="astryx-stack x78zum5 xdt5ytf xak3so x1x7z4sm x1vsv5vr x1nryj5t" data-direction="vertical" data-gap="2"><div class="astryx-stack x78zum5 x1q0g3np x1thn6ci xhq53yo x1a02dak" data-direction="horizontal" data-gap="1.5" data-wrap="wrap"><span class="astryx-badge x3nfvp2 x6s0dn4 xl56j7k xzye2dw x1grt7ep xt970qd xf314gf xjspbzw xjb2p0i x141an7d x1ltkj2j x1e4wzip xuxw1ft xeq5yr9 x193iq5w xeuugli x1tn5z8q x1sqjeoo xltfdvo" data-variant="green" title="브라우저"><span dir="ltr" class="xb3r6kr xlyipyv xeuugli x4ej8vm">브라우저</span></span><span class="astryx-badge x3nfvp2 x6s0dn4 xl56j7k xzye2dw x1grt7ep xt970qd xf314gf xjspbzw xjb2p0i x141an7d x1ltkj2j x1e4wzip xuxw1ft xeq5yr9 x193iq5w xeuugli x1tn5z8q xxqga8b xzfxgs9" data-variant="neutral" title="설치 없음"><span dir="ltr" class="xb3r6kr xlyipyv xeuugli x4ej8vm">설치 없음</span></span></div><h3 class="astryx-heading x1tgivj0 xii13ha xwjzt0u x1jcxfy8 x1lliihq xh015us" data-level="3" data-color="primary">비행시간 계산기</h3><p class="astryx-text xv1l7n4 xjm74w1 xw6l6zx xxovm9e x1lliihq xh015us" data-type="body" data-color="secondary">기체, 배터리, 모터와 프로펠러, 탑재물 조건으로 멀티콥터·고정익·VTOL의 비행시간을 어림합니다. 조건을 바꿔 가며 나란히 비교할 수 있습니다.</p><p class="astryx-text xjse4m1 xjm74w1 xw6l6zx x2mo6ok x1lliihq xh015us tool-action" data-type="body" data-color="accent">계산기 열기 ↗</p></div></div></div><div class="astryx-card x2kkz0m x1gjg4y x1ur0lmo xkl5mm8 x19py3nq x6fxh76 x195ugj0 xcbdnlk xdnta9e x153u1i6 xeuugli x7giv3 x1p8z4y0 xwmxj5m xw28qpl x9f619 x1c35znw x64h4k7 x14m0hsi xc1wllq x1vii845 xojybgt xfdwxua xu0ipoa x11k4f5r x1q3ppug xadgj3j x1p6yq3h x1fyui2f x4j7gld x19rxvyz xlimi1b x1o1bq0k x1t5kaiv x1506i8g x3z1glp x1as34vp xspp1mx x1tkjg3g xjxkvnp xprenbh x1fiew8m x1wyi48l x1xfe2ni x1buvt6y xyglmdk xo6h1o1 xmq3u8m x5rr2qb xp1ds82 x1pmdxx9 x137k1ec x135ma50 xcfde6v x1jxik6w x1x9b3rp x1os27km x18wmv1g x1fj5z48 x102ry9 xcwbja2 xpl7j7d x1q2p8vm x1jkigeo xrfh3k4" data-variant="muted" data-elevation="none"><div class="astryx-stack x78zum5 xdt5ytf xewh9hi x4olc9o" data-direction="vertical" data-gap="3"><div class="tool-media"><img src="img/tools/logcheck.webp" alt="" width="960" height="600" loading="lazy"/></div><div class="astryx-stack x78zum5 xdt5ytf xak3so x1x7z4sm x1vsv5vr x1nryj5t" data-direction="vertical" data-gap="2"><div class="astryx-stack x78zum5 x1q0g3np x1thn6ci xhq53yo x1a02dak" data-direction="horizontal" data-gap="1.5" data-wrap="wrap"><span class="astryx-badge x3nfvp2 x6s0dn4 xl56j7k xzye2dw x1grt7ep xt970qd xf314gf xjspbzw xjb2p0i x141an7d x1ltkj2j x1e4wzip xuxw1ft xeq5yr9 x193iq5w xeuugli x1tn5z8q x1sqjeoo xltfdvo" data-variant="green" title="브라우저"><span dir="ltr" class="xb3r6kr xlyipyv xeuugli x4ej8vm">브라우저</span></span><span class="astryx-badge x3nfvp2 x6s0dn4 xl56j7k xzye2dw x1grt7ep xt970qd xf314gf xjspbzw xjb2p0i x141an7d x1ltkj2j x1e4wzip xuxw1ft xeq5yr9 x193iq5w xeuugli x1tn5z8q x1e9xt6e xm47u9q" data-variant="orange" title="준비 중"><span dir="ltr" class="xb3r6kr xlyipyv xeuugli x4ej8vm">준비 중</span></span></div><h3 class="astryx-heading x1tgivj0 xii13ha xwjzt0u x1jcxfy8 x1lliihq xh015us" data-level="3" data-color="primary">비행 로그 분석기</h3><p class="astryx-text xv1l7n4 xjm74w1 xw6l6zx xxovm9e x1lliihq xh015us" data-type="body" data-color="secondary">PX4(.ulg)와 ArduPilot(.bin) 비행 로그를 올려 PID 응답 보고서, 비행 그래프, 3D 비행 경로를 한곳에서 봅니다.</p><p class="astryx-text xv1l7n4 xjm74w1 xw6l6zx x2mo6ok x1lliihq xh015us tool-action" data-type="body" data-color="secondary">준비되면 이곳에 연결합니다</p></div></div></div></div></div></section><section id="flow" class="band band-muted"><div class="wrap"><div class="section-head"><p class="astryx-text x1tgivj0 xcr08ib x1kq96og xmhvcl5 x1lliihq xh015us eyebrow" data-type="label" data-color="primary">쓰는 순서</p><h2 class="astryx-heading x1tgivj0 x1xvnhcw x1cpk1wn x12yy4cs x1lliihq xh015us x1w2vvpw section-title" data-level="2" data-color="primary">연습하고, 따져 보고, 돌아봅니다</h2></div><div class="astryx-grid xrvj5dj xqketvx x1qh66ti" data-gap="6" style="--x-gridTemplateColumns:repeat(auto-fill, minmax(min(100%, max(260px, calc((100% - 2 * var(--spacing-6)) / 3))), 1fr))"><div class="astryx-card x2kkz0m x1gjg4y x1ur0lmo xkl5mm8 x19py3nq x6fxh76 x195ugj0 xcbdnlk xdnta9e x153u1i6 xeuugli x7giv3 x1p8z4y0 x1de1mus xw28qpl x9f619 x1vii845 xojybgt x1ep0dkj x94cj42 x1hmud4d x1q8d17g x1c3n52a x180vrwl x1ntgf3t x1ftgg6u x19rxvyz xlimi1b x1o1bq0k x1t5kaiv x1506i8g x3z1glp x1as34vp xspp1mx x1tkjg3g xjxkvnp xprenbh x1fiew8m x1wyi48l x1xfe2ni x1buvt6y xyglmdk xo6h1o1 xmq3u8m x5rr2qb xp1ds82 x1pmdxx9 x137k1ec x135ma50 xcfde6v x1jxik6w x1x9b3rp x1os27km x18wmv1g x1fj5z48 x102ry9 xcwbja2 xpl7j7d x1q2p8vm x1jkigeo xrfh3k4 x1litavf x1y0btm7 x14i3s5s xs19ii7 x12frdag x1nex4ik xbv1mwh" data-variant="default" data-elevation="none"><div class="astryx-stack x78zum5 xdt5ytf xewh9hi x4olc9o" data-direction="vertical" data-gap="3"><span class="num">1</span><h3 class="astryx-heading x1tgivj0 xii13ha xwjzt0u x1jcxfy8 x1lliihq xh015us" data-level="3" data-color="primary">연습</h3><p class="astryx-text xv1l7n4 xjm74w1 xw6l6zx xxovm9e x1lliihq xh015us" data-type="body" data-color="secondary">실제 드론을 날리기 전에 시뮬레이터로 조종에 익숙해집니다. 교육용 기체로 이륙과 정지 비행을 익히고 FPV 기체와 건물 코스로 넘어갑니다.</p></div></div><div class="astryx-card x2kkz0m x1gjg4y x1ur0lmo xkl5mm8 x19py3nq x6fxh76 x195ugj0 xcbdnlk xdnta9e x153u1i6 xeuugli x7giv3 x1p8z4y0 x1de1mus xw28qpl x9f619 x1vii845 xojybgt x1ep0dkj x94cj42 x1hmud4d x1q8d17g x1c3n52a x180vrwl x1ntgf3t x1ftgg6u x19rxvyz xlimi1b x1o1bq0k x1t5kaiv x1506i8g x3z1glp x1as34vp xspp1mx x1tkjg3g xjxkvnp xprenbh x1fiew8m x1wyi48l x1xfe2ni x1buvt6y xyglmdk xo6h1o1 xmq3u8m x5rr2qb xp1ds82 x1pmdxx9 x137k1ec x135ma50 xcfde6v x1jxik6w x1x9b3rp x1os27km x18wmv1g x1fj5z48 x102ry9 xcwbja2 xpl7j7d x1q2p8vm x1jkigeo xrfh3k4 x1litavf x1y0btm7 x14i3s5s xs19ii7 x12frdag x1nex4ik xbv1mwh" data-variant="default" data-elevation="none"><div class="astryx-stack x78zum5 xdt5ytf xewh9hi x4olc9o" data-direction="vertical" data-gap="3"><span class="num">2</span><h3 class="astryx-heading x1tgivj0 xii13ha xwjzt0u x1jcxfy8 x1lliihq xh015us" data-level="3" data-color="primary">설계</h3><p class="astryx-text xv1l7n4 xjm74w1 xw6l6zx xxovm9e x1lliihq xh015us" data-type="body" data-color="secondary">기체를 꾸리거나 임무를 짤 때 계산기로 배터리와 탑재물에 따른 비행시간을 미리 따져 봅니다.</p></div></div><div class="astryx-card x2kkz0m x1gjg4y x1ur0lmo xkl5mm8 x19py3nq x6fxh76 x195ugj0 xcbdnlk xdnta9e x153u1i6 xeuugli x7giv3 x1p8z4y0 x1de1mus xw28qpl x9f619 x1vii845 xojybgt x1ep0dkj x94cj42 x1hmud4d x1q8d17g x1c3n52a x180vrwl x1ntgf3t x1ftgg6u x19rxvyz xlimi1b x1o1bq0k x1t5kaiv x1506i8g x3z1glp x1as34vp xspp1mx x1tkjg3g xjxkvnp xprenbh x1fiew8m x1wyi48l x1xfe2ni x1buvt6y xyglmdk xo6h1o1 xmq3u8m x5rr2qb xp1ds82 x1pmdxx9 x137k1ec x135ma50 xcfde6v x1jxik6w x1x9b3rp x1os27km x18wmv1g x1fj5z48 x102ry9 xcwbja2 xpl7j7d x1q2p8vm x1jkigeo xrfh3k4 x1litavf x1y0btm7 x14i3s5s xs19ii7 x12frdag x1nex4ik xbv1mwh" data-variant="default" data-elevation="none"><div class="astryx-stack x78zum5 xdt5ytf xewh9hi x4olc9o" data-direction="vertical" data-gap="3"><span class="num">3</span><h3 class="astryx-heading x1tgivj0 xii13ha xwjzt0u x1jcxfy8 x1lliihq xh015us" data-level="3" data-color="primary">분석</h3><p class="astryx-text xv1l7n4 xjm74w1 xw6l6zx xxovm9e x1lliihq xh015us" data-type="body" data-color="secondary">실제로 날린 뒤에는 비행 로그로 자세 응답과 경로를 돌아보고 다음 비행을 준비합니다.</p></div></div></div></div></section></main><footer class="footer"><div class="wrap footer-inner"><p class="astryx-text x1heor9g xjm74w1 xw6l6zx xxovm9e x1lliihq xh015us" data-type="body" data-color="inherit">© 2026 이충현(Choonghyun Lee). All rights reserved. · SENTIERY</p><p class="astryx-text x1heor9g xjm74w1 xw6l6zx xxovm9e x1lliihq xh015us" data-type="body" data-color="inherit">세종사이버대학교의 교표와 이름은 학교의 것입니다.</p><div class="footer-credits"><p class="astryx-text x1heor9g x141an7d x1ltkj2j xv8on6e x1lliihq xh015us" data-type="supporting" data-color="inherit">이 페이지는 Astryx(Meta, MIT)로 만들었고 글꼴은 Pretendard(SIL Open Font License)입니다.</p></div></div></footer></div>
 </body>
 </html>
