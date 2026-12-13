@@ -9,3 +9,4 @@
 - 그림은 SENTIERY 앱과 각 도구 화면을 찍어 줄인 것이다. 세종사이버대학교 교표와 이름은 학교의 것이다.
 
 © 2026 이충현(Choonghyun Lee). All rights reserved.
+학과 사이트의 [SJ-ARC 동아리](https://sj-arc.org/) 메뉴는 빌드 후 배포 전에 `node link-club.mjs`로 다시 적용할 수 있습니다.
